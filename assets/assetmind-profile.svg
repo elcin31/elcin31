@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title description">
+  <title id="title">AssetMind</title>
+  <desc id="description">Navy editorial banner with cream typography and an illustrative portfolio chart.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111F2D"/>
+      <stop offset="1" stop-color="#1C3445"/>
+    </linearGradient>
+    <linearGradient id="fill" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#D3AC72" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#D3AC72" stop-opacity=".02"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="268" rx="19" fill="url(#background)" stroke="#486071"/>
+  <path d="M56 59h35" stroke="#D3AC72" stroke-width="2"/>
+  <text x="105" y="64" fill="#D3AC72" font-family="monospace" font-size="16" letter-spacing="3">ТЕКУЩИЙ ПРОЕКТ</text>
+  <text x="51" y="151" fill="#F5EEDC" font-family="Georgia,serif" font-size="83" font-weight="700" letter-spacing="-4">AssetMind</text>
+  <text x="57" y="194" fill="#D3DCE0" font-family="Arial,sans-serif" font-size="23">Аналитика портфеля акций США</text>
+  <rect x="561" y="44" width="389" height="182" rx="12" fill="#101D2A" stroke="#415B6B"/>
+  <path d="M588 92h335m-335 30h335m-335 30h335m-335 30h335m-270-105v120m65-120v120m65-120v120m65-120v120m65-120v120" stroke="#2B4454" stroke-width="1"/>
+  <path d="M588 174l38-9 31 5 35-27 30 8 34-32 31 14 35-23 32 7 31-31 34-9v119H588z" fill="url(#fill)"/>
+  <path d="M588 174l38-9 31 5 35-27 30 8 34-32 31 14 35-23 32 7 31-31 34-9" fill="none" stroke="#D3AC72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="919" cy="77" r="5" fill="#F5EEDC"/>
+  <text x="588" y="212" fill="#9EAFBA" font-family="monospace" font-size="11" letter-spacing="2">ИЛЛЮСТРАЦИЯ</text>
+</svg>
